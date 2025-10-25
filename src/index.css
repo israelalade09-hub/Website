@@ -1,0 +1,30 @@
+@import "tailwindcss";
+.custom-btn
+{
+    @apply w-32 h-12 bg-blue-500 hover:bg-blue-700 text-white font-bold rounded-full ;
+}
+
+.style-1
+{
+    @apply text-blue-500 text-4xl font-bold
+}
+
+.style-2
+{
+    @apply text-red-500 text-2xl italic
+}
+
+.medium-text
+{
+    @apply text-yellow-500 text-3xl underline
+}
+
+.small-text
+{
+    @apply text-black text-xl 
+}
+
+.custom-btn2
+{
+    @apply w-32 h-12 bg-gray-500 hover:bg-red-500 text-white font-bold rounded-full hover:text-black
+}
